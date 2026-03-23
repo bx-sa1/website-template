@@ -1,0 +1,105 @@
+:root {
+  /* Base */
+  --bg-primary:   #0b0f14;
+  --bg-secondary: #121821;
+  --bg-elevated:  #1a2330;
+
+  /* Text */
+  --text-primary:   #e6edf3;
+  --text-secondary: #9fb0c3;
+  --text-muted:     #6b7c8f;
+
+  /* Accent */
+  --accent:        #4fd1c5;
+  --accent-hover:  #38b2ac;
+
+  /* Borders */
+  --border: #263241;
+
+  /* Map to your existing system */
+  --pico-background-color: var(--bg-primary);
+  --pico-color:            var(--text-primary);
+  --pico-primary:          var(--accent);
+  --pico-primary-hover:    var(--accent-hover);
+  --pico-font-family:      'Georgia', serif;
+}
+:root.light {
+    /* Base */
+    --bg-primary:   #f4f4f9;
+    --bg-secondary: #ffffff;
+    --bg-elevated:  #ffffff;
+
+    /* Text */
+    --text-primary:   #2f4550;
+    --text-secondary: #586f7c;
+    --text-muted:     #7a8c98;
+
+    /* Accent */
+    --accent:       #2f4550;
+    --accent-hover: #586f7c;
+
+    /* Borders */
+    --border: #b8dbd9;
+
+    /* Pico mapping */
+    --pico-background-color: var(--bg-primary);
+    --pico-color:            var(--text-primary);
+    --pico-primary:          var(--accent);
+    --pico-primary-hover:    var(--accent-hover);
+}
+
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 2rem;
+  border-bottom: 1px solid var(--border);
+  position: sticky;
+  top: 0;
+  background: var(--bg-secondary);
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 1.5rem;
+  margin: 0;
+  padding: 0;
+}
+
+main {
+  max-width: 720px;
+  margin: 0 auto;
+  padding: 2rem;
+}
+
+section {
+  padding: 3rem 0;
+}
+
+#hero h1 {
+  font-size: 3rem;
+  line-height: 1.1;
+  margin-bottom: 1rem;
+}
+
+#hero em {
+  color: var(--accent);
+}
+
+article {
+  border-left: 3px solid var(--accent);
+  padding-left: 1.2rem;
+  margin-bottom: 2rem;
+}
+
+article small {
+  color: var(--text-muted);
+}
+
+footer {
+  text-align: center;
+  padding: 2rem;
+  border-top: 1px solid var(--border);
+  color: var(--text-secondary);
+}
